@@ -17,9 +17,7 @@ Disable or remove the official Store extension first. Chrome allows only one ext
 
 ## Release
 
-GitHub Actions packs `dist/` into a ZIP and a CRX.
-
-The CRX must be signed with the private key that matches the manifest `key`. Store that PEM in the repository secret `EXTENSION_PEM`. Do not commit the PEM.
+GitHub Actions always packs `dist/` into a ZIP. If the repository secret `EXTENSION_PEM` is set, it also packs a CRX signed with that PEM. The PEM public key must match the manifest `key`. Do not commit the PEM.
 
 Create a release by pushing a tag:
 

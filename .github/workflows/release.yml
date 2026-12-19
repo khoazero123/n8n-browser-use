@@ -22,7 +22,7 @@ jobs:
           echo "extension id: $actual"
           test "$actual" = "cegmdpndekdfpnafgacidejijecomlhh"
 
-      - name: Pack ZIP and CRX
+      - name: Pack ZIP, and CRX when EXTENSION_PEM is set
         env:
           EXTENSION_PEM: ${{ secrets.EXTENSION_PEM }}
         run: bash scripts/pack_release.sh

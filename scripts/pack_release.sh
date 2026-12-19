@@ -23,9 +23,12 @@ rm -f "$ZIP" "$CRX"
 	zip -qr "$ZIP" . -x "*.map"
 )
 
+echo "zip $ZIP"
+echo "id $ACTUAL_ID"
+
 if [[ -z "${EXTENSION_PEM:-}" ]]; then
-	echo "EXTENSION_PEM is required to pack a CRX with a stable ID" >&2
-	exit 1
+	echo "EXTENSION_PEM is not set; skip CRX packing"
+	exit 0
 fi
 
 PEM_FILE="$(mktemp)"
@@ -63,6 +66,4 @@ fi
 "$CHROME_BIN" --pack-extension="$PACK_DIR" --pack-extension-key="$PEM_FILE" --no-sandbox --disable-gpu
 mv "${PACK_DIR}.crx" "$CRX"
 
-echo "zip $ZIP"
 echo "crx $CRX"
-echo "id $ACTUAL_ID"
