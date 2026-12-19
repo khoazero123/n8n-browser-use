@@ -4,17 +4,35 @@ Chrome extension that lets n8n AI Assistant / Agents control browser tabs over a
 
 This fork allows **any hostname**. Remote relays must use `wss` / `https`. Plaintext `ws` / `http` stays limited to localhost.
 
+The manifest `key` keeps extension ID `cegmdpndekdfpnafgacidejijecomlhh`.
+
 ## Load unpacked
 
-1. Open `brave://extensions` or `chrome://extensions`.
-2. Enable Developer mode.
-3. Load unpacked and select the `dist/` folder.
+1. Download the ZIP from the latest GitHub Release, or use `dist/`.
+2. Open `brave://extensions` or `chrome://extensions`.
+3. Enable Developer mode.
+4. Load unpacked and select the unpacked folder.
 
-The unpacked ID differs from the official Chrome Web Store ID unless the manifest keeps the store `key`.
+Disable or remove the official Store extension first. Chrome allows only one extension with this ID.
+
+## Release
+
+GitHub Actions packs `dist/` into a ZIP and a CRX.
+
+The CRX must be signed with the private key that matches the manifest `key`. Store that PEM in the repository secret `EXTENSION_PEM`. Do not commit the PEM.
+
+Create a release by pushing a tag:
+
+```bash
+git tag v0.0.10
+git push origin v0.0.10
+```
+
+Or run the **Release extension** workflow from the Actions tab.
 
 ## Build
 
-The UI depends on the n8n workspace (`@n8n/design-system`). Build from the n8n monorepo package `@n8n/mcp-browser-extension`, then copy `dist/` here.
+The UI depends on the n8n workspace (`@n8n/design-system`). Build from the n8n monorepo package `@n8n/mcp-browser-extension`, then copy `dist/` here. Keep the manifest `key` after each rebuild.
 
 ## Privacy Policy
 
