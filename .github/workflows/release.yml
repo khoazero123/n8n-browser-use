@@ -20,7 +20,7 @@ jobs:
         run: |
           actual="$(python3 scripts/extension_id.py dist/manifest.json)"
           echo "extension id: $actual"
-          test "$actual" = "cegmdpndekdfpnafgacidejijecomlhh"
+          test "$actual" = "pibfabfpfeocafniddfobkdpjogaieji"
 
       - name: Pack ZIP, and CRX when EXTENSION_PEM is set
         env:
@@ -32,6 +32,13 @@ jobs:
         with:
           name: n8n-browser-use
           path: release/*
+
+      - name: Publish to Chrome Web Store
+        env:
+          CWS_SERVICE_ACCOUNT_JSON: ${{ secrets.CWS_SERVICE_ACCOUNT_JSON }}
+          CWS_PUBLISHER_ID: ${{ secrets.CWS_PUBLISHER_ID }}
+          CWS_EXTENSION_ID: pibfabfpfeocafniddfobkdpjogaieji
+        run: python3 scripts/publish_cws.py
 
       - name: Create GitHub Release
         if: startsWith(github.ref, 'refs/tags/')

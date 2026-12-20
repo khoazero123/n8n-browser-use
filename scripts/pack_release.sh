@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DIST="$ROOT/dist"
 OUT="$ROOT/release"
-EXPECTED_ID="cegmdpndekdfpnafgacidejijecomlhh"
+EXPECTED_ID="pibfabfpfeocafniddfobkdpjogaieji"
 VERSION="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["version"])' "$DIST/manifest.json")"
 ACTUAL_ID="$(python3 "$ROOT/scripts/extension_id.py" "$DIST/manifest.json")"
 

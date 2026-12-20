@@ -4,7 +4,7 @@ Chrome extension that lets n8n AI Assistant / Agents control browser tabs over a
 
 This fork allows **any hostname**. Remote relays must use `wss` / `https`. Plaintext `ws` / `http` stays limited to localhost.
 
-The manifest `key` keeps extension ID `cegmdpndekdfpnafgacidejijecomlhh`.
+The manifest `key` keeps extension ID `pibfabfpfeocafniddfobkdpjogaieji`.
 
 ## Load unpacked
 
@@ -13,17 +13,19 @@ The manifest `key` keeps extension ID `cegmdpndekdfpnafgacidejijecomlhh`.
 3. Enable Developer mode.
 4. Load unpacked and select the unpacked folder.
 
-Disable or remove the official Store extension first. Chrome allows only one extension with this ID.
+If another copy of this listing is already installed, remove it first. Chrome allows only one extension with this ID.
 
 ## Release
 
 GitHub Actions always packs `dist/` into a ZIP. If the repository secret `EXTENSION_PEM` is set, it also packs a CRX signed with that PEM. The PEM public key must match the manifest `key`. Do not commit the PEM.
 
+If `CWS_SERVICE_ACCOUNT_JSON` and `CWS_PUBLISHER_ID` are set, the same workflow uploads the ZIP to Chrome Web Store item `pibfabfpfeocafniddfobkdpjogaieji` and submits it for review. Increase `manifest.json` `version` before each Store upload.
+
 Create a release by pushing a tag:
 
 ```bash
-git tag v0.0.10
-git push origin v0.0.10
+git tag v0.0.11
+git push origin v0.0.11
 ```
 
 Or run the **Release extension** workflow from the Actions tab.
@@ -41,5 +43,5 @@ The old URL `https://khoazero123.github.io/n8n-browser-use/privacy.html` redirec
 
 ## Links
 
-- Chrome Web Store listing: *(pending review)*
+- Chrome Web Store listing: https://chromewebstore.google.com/detail/pibfabfpfeocafniddfobkdpjogaieji
 - Homepage: https://n8n.megavn.net

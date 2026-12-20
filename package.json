@@ -1,6 +1,6 @@
 {
   "name": "@n8n/mcp-browser-extension",
-  "version": "0.0.10",
+  "version": "0.0.11",
   "private": true,
   "description": "Browser Use for n8n — Chrome extension that lets n8n AI control browser tabs via CDP",
   "scripts": {

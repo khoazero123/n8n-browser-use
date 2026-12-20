@@ -1,7 +1,7 @@
 {
 	"manifest_version": 3,
 	"name": "Browser Use for n8n",
-	"version": "0.0.10",
+	"version": "0.0.11",
 	"description": "Let n8n AI set up credentials, fill out forms, and automate anything in your browser",
 	"permissions": [
 		"debugger",
@@ -52,5 +52,5 @@
 		"48": "icons/icon-48.png",
 		"128": "icons/icon-128.png"
 	},
-	"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvRoWEdJjhgP9qs6R1jcemywrw+I91EJZtYur5C97hjjUc5nPao4jSv1qXFksdKuMddb9IEvzBElr5EYsXSaiVqdbRl8Gge0xYV1gGga653T2d9BuXL7NKv/wZxJ2i/coHSjhhIULQUBAVwu0JFMbHY5T8LfqrzBljuY7u1Xa7jmLmx0QrsoKLbGUoOBVZz4ztEGKEQHEelgg+ph2LrcYJczMBZ80PaHQAaWrvbCYF4vnZLd++Svy70ZCt7gr93L8BXHc8j1c3VojQTk+Uvqhm/4nZdYHlEmruQkd0pE+zTyegbcDlw0oc+6sLbsc0CqmJz8zH0OvSTfSVK7h6LNwbQIDAQAB"
+	"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlaftoPYduP5nTbUoxjM92hd3UCJMXb4Rio4t/fwjMjIl9WVxJKmkXy7SRxOfpJqg4Y7Ua/npwcr82fcigBxaDD6lev9gxw2LLEDItIw3e3QlqeXyJ3aqmt84Sm45dFw4k1N7z+ppJTUdxxpB8CowUV0N0WZHZm+NR92Ho3SOzlh2IQLwDN6hAXbJv8cQ6XA8nyJ1UovZn3ghYx2lzS16yEwHA7at9B214SoIy0ppMB3Y8UPS9LngGpain3Dw2tOq4EPRgXmqQMlNeW4TmphracTmag8dvNEVFQIGRQZT5t8keJkGRGj/76xD5HoITSi81pMW6v5Stalf3IpiAX4LtwIDAQAB"
 }
